@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-group="Фильмы",Tears of Steel (фильм)
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-group="Фильмы",Big Buck Bunny (мультфильм)
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-group="Демо",Apple BipBop (демо)
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8

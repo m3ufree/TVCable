@@ -1,20 +1,6 @@
-# TVCable Playlists
+# TVCable
 
-## About TVCable
+Плейлисты m3u удалены — каналы TVCable теперь зашиты прямо в игру The Sandbox Game
+(см. репозиторий m3ufree/The-Sandbox-Game, блок TVCABLE_CHANNELS в game.js).
 
-TVCable is a collection of M3U playlists designed for the Zuxre player.
-These playlists provide access to various channels including federal,
-educational, and premium series.
-
-## Contents
-
-- **all.m3u** - All channels in one playlist
-- **federal.m3u** - Federal channels
-- **znanie.m3u** - Knowledge and educational channels
-- **premiumserials.m3u** - Premium series and movies
-
-## How to Use
-
-1. **Clone the Repository**
-   ```sh
-   git clone https://github.com/m3ufree/TVCable
+Внешние .m3u файлы больше не используются.
